@@ -1,3 +1,5 @@
+> **Descontinuado (dezembro de 2026).** Este repo não recebe mais atualização. Use [gc-dev-harness](https://github.com/gccintra/gc-dev-harness) (desenvolvimento), [gc-product-harness](https://github.com/gccintra/gc-product-harness) (produto e design) ou [gc-full-harness](https://github.com/gccintra/gc-full-harness) (os dois).
+
 # gc-harness
 
 Harness de codificação compartilhado para **Claude Code, Codex e OpenCode**.
